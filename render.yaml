@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: balance-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./docker/server.Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: GIN_MODE
+        value: release
+      - key: MONGO_DATABASE
+        value: balance
+      - key: MONGO_URI
+        sync: false # Paste your free MongoDB Atlas M0 connection string
+      - key: JWT_SECRET
+        generateValue: true

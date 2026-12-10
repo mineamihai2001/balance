@@ -1,0 +1,14 @@
+# Environment & Secrets
+.env
+server/.env
+
+# Go
+server/tmp/
+tmp/
+
+# Xcode / Swift
+client/DerivedData/
+client/build/
+*.xcuserdata
+xcuserdata/
+.DS_Store

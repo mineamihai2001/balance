@@ -1,0 +1,14 @@
+root = "."
+
+tmp_dir = "../tmp"
+
+[build]
+  cmd = "CGO_ENABLED=0 GOOS=linux go build -o ../tmp/balance-server ."
+  bin = "../tmp/balance-server"
+  delay = 1000
+
+[log]
+  time = false
+
+[misc]
+  clean_on_exit = true
